@@ -1,6 +1,4 @@
 import sys
-from collections import Counter
-from math import prod
 
 if len(sys.argv) != 2:
     sys.exit("Please enter the file name for the input file.")
